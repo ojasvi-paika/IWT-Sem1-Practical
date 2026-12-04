@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: lightgray;
+}
+
+.navbar {
+    background-color: blue;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.main {
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+}
+
+.main img {
+    width: 500px;
+    height: 300px;
+}
+
+.courses {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 600px;
+    height: 200px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+.contact {
+    background-color: yellow;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact input {
+    display: block;
+    width: 500px;
+    margin: 20px;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
